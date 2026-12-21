@@ -16,5 +16,6 @@ Topics covered so far:
 - Trees
 - Heaps
 - backtracking
-
+- greedy
+- -graphs
   
